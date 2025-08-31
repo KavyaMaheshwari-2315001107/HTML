@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form>
+  <h1>Basic Form</h1>
+  <fieldset>
+    <legend>Personal Information</legend>
+    <label for="Info">Name:</label>
+    <input type="text" name="about" id="Info" required>
+    <br/>
+    <br/>
+    <label for="Mail">Email:</label>
+    <input type="email" name="Mail" id="Info" required>
+    <br/>
+    <br/>
+    <label>
+      Enter your phone number in Format:(123)-456-7890:
+    <input type="tel1" name="Tel" id="Info" pattern="[0-9]{3}" placeholder="###" size="3" maxlength="3">
+    <input type="tel2" name="Tel" id="Info" pattern="[0-9]{3}" placeholder="###" size="3" maxlength="3" required>
+    <input type="tel3" name="Tel" id="Info" pattern="[0-9]{4}" size="3" maxlength="4" placeholder="####">
+    <br/>
+    <br/>
+    <label for="DoB">Date:</label>
+    <input type="date" name="date" id="Dob" required>
+    <br/>
+    <br/>
+    <label for="Gender">Gender:</label>
+    <input type="radio" name="Gender" id="male">
+    <label for="male">Male</label>
+    <input type="radio" name="Gender" id="female">
+    <label for="female">Female</label>
+    <input type="radio" name="Gender" id="Other">
+    <label for="other">other</label>
+    <br/>
+    <br/>
+    <label for="place">Country:</label>
+    <select name="citizen" id="place" required>
+      <option value="United States">United States</option>
+      <option value="India">India</option>
+      <option value="Unites Kingdom">United Kingdom</option>
+      <option value="Africa">Africa</option>
+      <option value="Russia">Russia</option>
+    <select>
+  </fieldset>
+  <br/>
+  <fieldset>
+    <legend>Address:</legend>
+    <label for="street">Street:</label>
+    <input type="text" name="place" id="street">
+    <br/>
+    <br/>
+    <label for="city">City:</label>
+    <input type="text" name="place" id="city">
+    <br/>
+    <br/>
+    <label for="street">Zip Code:</label>
+    <input type="text" name="place" id="street">
+  </fieldset>
+  <br/>
+  <fieldset>
+    <legend>Other Information</legend>
+    <label for="area">Comments:</label>
+    <br/>
+    <br/>
+    <textarea name="textarea" id="area" placeholder="Any comments"></textarea>
+    <input type="checkbox" name="condition" id="Terms">
+    <label for="Terms">I agree to the terms of service</label required>
+    <br/>
+    <br/>
+    <input type="submit" name="submit"  id="submit" required>
+  </fieldset>
+  </form>
+</body>
+</html>
